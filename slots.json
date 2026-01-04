@@ -1,0 +1,12 @@
+{
+  "slot1": {
+    "time": "3:00 PM",
+    "total": 40,
+    "booked": 0
+  },
+  "slot2": {
+    "time": "10:00 PM",
+    "total": 40,
+    "booked": 0
+  }
+}
